@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en" class="wide"><head><meta charset="utf-8"><title>CYBER ESCAPE ROOM · HOST</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="style.css"></head><body class="wide"><main>
+<section id="login"><h1>HOST CONTROL ROOM</h1><div class="card" style="max-width:420px;margin:16px auto"><input id="em" type="email" placeholder="Host email"><input id="pw" type="password" placeholder="Password" style="margin-top:10px"><button class="btn" id="li">SIGN IN</button><div class="err" id="err"></div></div></section>
+<section id="dash" hidden><h1>CYBER ESCAPE ROOM · HOST</h1>
+<div class="grid">
+<div class="card"><h2>CONNECTED PLAYERS</h2><div class="st" id="cnt">0 joined · 0 online</div><div id="pl"></div></div>
+<div class="card"><h2>MISSION CONTROL</h2><div class="st" id="stt">LOBBY</div><div class="tm" id="tm">--</div><div class="st c" id="sub"></div>
+<div id="vw" hidden><div class="vault" id="v"><div class="d dl"></div><div class="d dr"></div><div class="wh"></div><div class="gl">🔓</div></div><div class="big fx">ESCAPE SUCCESSFUL!</div></div>
+<div class="c"><button class="btn s" id="bs">START GAME</button><button class="btn s" id="bn">NEXT QUESTION</button><button class="btn s" id="bl">SHOW LEADERBOARD</button><button class="btn s" id="be">END GAME</button><button class="btn s" id="br">RESTART GAME</button></div><div class="err" id="msg"></div></div>
+<div class="card"><h2>LEADERBOARD</h2><div id="lb"></div></div></div></section>
+</main><script type="module" src="host.js"></script></body></html>

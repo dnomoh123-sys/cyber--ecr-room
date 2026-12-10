@@ -1,0 +1,8 @@
+{
+ "q1":{"text":"What is the main job of DNS?","options":["Encrypt all web traffic","Translate domain names into IP addresses","Store website files","Block dangerous websites"],"answer":1},
+ "q2":{"text":"What is a recursive DNS resolver?","options":["A server that hosts websites","A router inside your home","A server that only stores IPv6 addresses","A server that asks other DNS servers on your behalf to find the answer"],"answer":3},
+ "q3":{"text":"What does a Root DNS server tell the resolver?","options":["Which TLD server handles the domain extension, such as .com","The IP address of www.google.com","The password of the domain owner","The content of the web page"],"answer":0},
+ "q4":{"text":"For www.google.com, which server does the resolver ask right after the Root server?","options":["The authoritative server for google.com","The user's web browser","The .com TLD server","Another Root server"],"answer":2},
+ "q5":{"text":"Which server gives the final answer with the IP address of the domain?","options":["The Root server","The authoritative name server","The TLD server","The user's keyboard"],"answer":1},
+ "q6":{"text":"A resolver already has a saved answer that has not expired (TTL). What does it do?","options":["Returns the cached IP address right away, without asking other servers","Asks the Root server again anyway","Deletes the record and shows an error","Blocks the request"],"answer":0}
+}

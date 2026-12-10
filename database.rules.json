@@ -1,0 +1,39 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "bank": {
+      ".read": "auth.token.email == 'HOST_EMAIL'",
+      ".write": "auth.token.email == 'HOST_EMAIL'"
+    },
+    "game": {
+      ".read": "auth != null",
+      ".write": "auth.token.email == 'HOST_EMAIL'"
+    },
+    "scores": {
+      ".read": "auth != null",
+      ".write": "auth.token.email == 'HOST_EMAIL'"
+    },
+    "players": {
+      ".read": "auth != null",
+      "$uid": {
+        ".write": "auth != null && (auth.uid == $uid || auth.token.email == 'HOST_EMAIL')",
+        "name": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 20 && (!data.exists() || data.val() == newData.val())" },
+        "online": { ".validate": "newData.isBoolean()" },
+        "joinedAt": { ".validate": "newData.isNumber()" },
+        "$other": { ".validate": false }
+      }
+    },
+    "answers": {
+      ".write": "auth.token.email == 'HOST_EMAIL'",
+      "$q": {
+        ".read": "auth.token.email == 'HOST_EMAIL'",
+        "$uid": {
+          ".read": "auth != null && auth.uid == $uid",
+          ".write": "auth != null && auth.uid == $uid && !data.exists() && root.child('players/' + $uid).exists() && root.child('game/state').val() == 'question' && root.child('game/qkey').val() == $q && now <= root.child('game/endsAt').val() + 1500",
+          ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 3"
+        }
+      }
+    }
+  }
+}

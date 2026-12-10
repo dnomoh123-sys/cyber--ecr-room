@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>CYBER ESCAPE ROOM</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="style.css"></head><body><main>
+<section class="scr" id="s-load"><h1>CYBER ESCAPE ROOM</h1><p class="c">Connecting to the network…</p></section>
+<section class="scr" id="s-join" hidden><div class="vault"><div class="d dl"></div><div class="d dr"></div><div class="wh"></div><div class="gl">🔓</div></div>
+<h1>CYBER ESCAPE ROOM</h1><p class="c">You are locked inside a digital vault. Solve the DNS challenges with your team to unlock the exit.</p>
+<div class="card"><input id="nm" maxlength="20" placeholder="Your name" autocomplete="off"><button class="btn" id="join">JOIN ROOM</button><div class="err" id="err"></div></div></section>
+<section class="scr" id="s-wait" hidden><h1>ACCESS GRANTED</h1><div class="big">✔ You joined the room</div><div class="card c"><h2 id="me"></h2><p>Waiting for the host to start the game. Keep this page open.</p></div></section>
+<section class="scr" id="s-q" hidden><h2 class="c" id="qn"></h2><div class="tm" id="tq">25</div><div class="bar"><i id="bq"></i></div><div class="card" style="font-size:20px;line-height:1.4" id="qt"></div><div id="ops"></div></section>
+<section class="scr" id="s-sub" hidden><div class="tm" id="ts">25</div><div class="big fx">ANSWER SUBMITTED!</div><p class="c">Your answer is locked. Wait for the host.</p></section>
+<section class="scr" id="s-closed" hidden><h1>ANSWERS LOCKED</h1><div class="card c"><p>Your SCORE</p><div class="tm" id="sc">0</div><p>Look at the host screen for the next step.</p></div></section>
+<section class="scr" id="s-lb" hidden><h1>LEADERBOARD</h1><div id="lb"></div></section>
+<section class="scr" id="s-final" hidden><div class="vault" id="v"><div class="d dl"></div><div class="d dr"></div><div class="wh"></div><div class="gl">🔓</div></div>
+<div class="big fx">ESCAPE SUCCESSFUL!</div><div class="card c"><p id="fr"></p></div><div id="flb"></div></section>
+</main><script type="module" src="app.js"></script></body></html>
